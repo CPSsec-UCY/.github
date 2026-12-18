@@ -34,7 +34,7 @@ detection, and adversarial machine learning.
 <!-- STATS:START -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/stats.svg?v=f64ae431e92e" width="100%" alt="CPSEC-UCY organization statistics" />
+<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/stats.svg?v=7176258c48cf" width="100%" alt="CPSEC-UCY organization statistics" />
 
 </div>
 <!-- STATS:END -->
@@ -47,7 +47,7 @@ detection, and adversarial machine learning.
 <div align="center">
 
 <img src="https://img.shields.io/badge/TELEMETRY-TRAILING_365_DAYS-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="telemetry window" />
-<img src="https://img.shields.io/badge/SNAPSHOT-2026--12--17-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="snapshot date" />
+<img src="https://img.shields.io/badge/SNAPSHOT-2026--12--18-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="snapshot date" />
 <img src="https://img.shields.io/badge/OPERATORS-7-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="operator count" />
 
 <table>
@@ -77,7 +77,7 @@ detection, and adversarial machine learning.
 <img src="https://img.shields.io/badge/COMMITS%2FDAY-0.26-7ee787?style=flat-square&amp;labelColor=0d1117" alt="commits per day" />
 <img src="https://img.shields.io/badge/TOTAL-94-7ee787?style=flat-square&amp;labelColor=0d1117" alt="total commits" />
 <br/>
-<img src="https://img.shields.io/badge/STREAK-3d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
+<img src="https://img.shields.io/badge/STREAK-4d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
 <img src="https://img.shields.io/badge/BEST-8d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
 <br/>
 <sub><code>ACTIVE</code></sub>
@@ -167,7 +167,7 @@ detection, and adversarial machine learning.
 </table>
 
 <p><b>VELOCITY LEADER</b> &rarr; <a href="https://github.com/atsana01">@atsana01</a> · 3.87 commits/day<br/>
-<b>STREAK LEADER</b> &rarr; <a href="https://github.com/Slayingripper">@Slayingripper</a> · 3-day active streak</p>
+<b>STREAK LEADER</b> &rarr; <a href="https://github.com/Slayingripper">@Slayingripper</a> · 4-day active streak</p>
 
 <sub>Metrics are computed from public contribution telemetry over the last 365 days. Private
 contributions may be undercounted. Streaks count consecutive days with at least one commit.
@@ -182,7 +182,7 @@ Operators with no commits in the window are hidden.</sub>
 <!-- ACTIVITY:START -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/combined-activity.svg?v=aa821a267d6e" width="100%" alt="Combined contribution activity across CPSEC-UCY operators" />
+<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/combined-activity.svg?v=4fbfd4ddb0f4" width="100%" alt="Combined contribution activity across CPSEC-UCY operators" />
 
 <sub>Combined public contribution activity · 7 operators · trailing 365 days</sub>
 </div>
