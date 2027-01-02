@@ -34,7 +34,7 @@ detection, and adversarial machine learning.
 <!-- STATS:START -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/stats.svg?v=f44f2022d2bd" width="100%" alt="CPSEC-UCY organization statistics" />
+<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/stats.svg?v=bc5770d41d87" width="100%" alt="CPSEC-UCY organization statistics" />
 
 </div>
 <!-- STATS:END -->
@@ -47,15 +47,30 @@ detection, and adversarial machine learning.
 <div align="center">
 
 <img src="https://img.shields.io/badge/TELEMETRY-TRAILING_365_DAYS-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="telemetry window" />
-<img src="https://img.shields.io/badge/SNAPSHOT-2027--01--01-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="snapshot date" />
+<img src="https://img.shields.io/badge/SNAPSHOT-2027--01--02-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="snapshot date" />
 <img src="https://img.shields.io/badge/OPERATORS-7-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="operator count" />
 
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/Slayingripper"><img src="https://github.com/Slayingripper.png?size=160" width="112" height="112" alt="Slayingripper" /></a>
+<a href="https://github.com/drousias"><img src="https://github.com/drousias.png?size=160" width="112" height="112" alt="drousias" /></a>
 <br/>
 <img src="https://img.shields.io/badge/RANK-01-FFD700?style=for-the-badge&amp;labelColor=0d1117" alt="rank 1" />
+<br/>
+<b><a href="https://github.com/drousias">@drousias</a></b>
+<br/>
+<img src="https://img.shields.io/badge/COMMITS%2FDAY-0.30-7ee787?style=flat-square&amp;labelColor=0d1117" alt="commits per day" />
+<img src="https://img.shields.io/badge/TOTAL-109-7ee787?style=flat-square&amp;labelColor=0d1117" alt="total commits" />
+<br/>
+<img src="https://img.shields.io/badge/STREAK-2d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
+<img src="https://img.shields.io/badge/BEST-6d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
+<br/>
+<sub><code>LEAD</code></sub>
+</td>
+<td align="center" width="33%">
+<a href="https://github.com/Slayingripper"><img src="https://github.com/Slayingripper.png?size=160" width="112" height="112" alt="Slayingripper" /></a>
+<br/>
+<img src="https://img.shields.io/badge/RANK-02-C0C0C0?style=for-the-badge&amp;labelColor=0d1117" alt="rank 2" />
 <br/>
 <b><a href="https://github.com/Slayingripper">@Slayingripper</a></b>
 <br/>
@@ -65,12 +80,12 @@ detection, and adversarial machine learning.
 <img src="https://img.shields.io/badge/STREAK-1d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
 <img src="https://img.shields.io/badge/BEST-8d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
 <br/>
-<sub><code>LEAD</code></sub>
+<sub><code>ACTIVE</code></sub>
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/tsekoss"><img src="https://github.com/tsekoss.png?size=160" width="112" height="112" alt="tsekoss" /></a>
 <br/>
-<img src="https://img.shields.io/badge/RANK-02-C0C0C0?style=for-the-badge&amp;labelColor=0d1117" alt="rank 2" />
+<img src="https://img.shields.io/badge/RANK-03-e0a96d?style=for-the-badge&amp;labelColor=0d1117" alt="rank 3" />
 <br/>
 <b><a href="https://github.com/tsekoss">@tsekoss</a></b>
 <br/>
@@ -82,10 +97,12 @@ detection, and adversarial machine learning.
 <br/>
 <sub><code>IDLE</code></sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
-<a href="https://github.com/HafizMuhammadSobanKhan"><img src="https://github.com/HafizMuhammadSobanKhan.png?size=160" width="112" height="112" alt="HafizMuhammadSobanKhan" /></a>
+<a href="https://github.com/HafizMuhammadSobanKhan"><img src="https://github.com/HafizMuhammadSobanKhan.png?size=160" width="88" height="88" alt="HafizMuhammadSobanKhan" /></a>
 <br/>
-<img src="https://img.shields.io/badge/RANK-03-e0a96d?style=for-the-badge&amp;labelColor=0d1117" alt="rank 3" />
+<img src="https://img.shields.io/badge/RANK-04-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="rank 4" />
 <br/>
 <b><a href="https://github.com/HafizMuhammadSobanKhan">@HafizMuhammadSobanKhan</a></b>
 <br/>
@@ -94,23 +111,6 @@ detection, and adversarial machine learning.
 <br/>
 <img src="https://img.shields.io/badge/STREAK-0d-30363d?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
 <img src="https://img.shields.io/badge/BEST-1d-30363d?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
-<br/>
-<sub><code>IDLE</code></sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<a href="https://github.com/drousias"><img src="https://github.com/drousias.png?size=160" width="88" height="88" alt="drousias" /></a>
-<br/>
-<img src="https://img.shields.io/badge/RANK-04-7ee787?style=for-the-badge&amp;labelColor=0d1117" alt="rank 4" />
-<br/>
-<b><a href="https://github.com/drousias">@drousias</a></b>
-<br/>
-<img src="https://img.shields.io/badge/COMMITS%2FDAY-0.03-7ee787?style=flat-square&amp;labelColor=0d1117" alt="commits per day" />
-<img src="https://img.shields.io/badge/TOTAL-11-7ee787?style=flat-square&amp;labelColor=0d1117" alt="total commits" />
-<br/>
-<img src="https://img.shields.io/badge/STREAK-0d-30363d?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
-<img src="https://img.shields.io/badge/BEST-6d-30363d?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
 <br/>
 <sub><code>IDLE</code></sub>
 </td>
@@ -139,7 +139,7 @@ detection, and adversarial machine learning.
 <img src="https://img.shields.io/badge/COMMITS%2FDAY-0.01-7ee787?style=flat-square&amp;labelColor=0d1117" alt="commits per day" />
 <img src="https://img.shields.io/badge/TOTAL-2-7ee787?style=flat-square&amp;labelColor=0d1117" alt="total commits" />
 <br/>
-<img src="https://img.shields.io/badge/STREAK-1d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
+<img src="https://img.shields.io/badge/STREAK-2d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="current streak" />
 <img src="https://img.shields.io/badge/BEST-4d-7ee787?style=flat-square&amp;labelColor=0d1117" alt="longest streak" />
 <br/>
 <sub><code>ACTIVE</code></sub>
@@ -166,8 +166,8 @@ detection, and adversarial machine learning.
 </tr>
 </table>
 
-<p><b>VELOCITY LEADER</b> &rarr; <a href="https://github.com/Slayingripper">@Slayingripper</a> · 0.26 commits/day<br/>
-<b>STREAK LEADER</b> &rarr; <a href="https://github.com/Slayingripper">@Slayingripper</a> · 1-day active streak</p>
+<p><b>VELOCITY LEADER</b> &rarr; <a href="https://github.com/drousias">@drousias</a> · 0.30 commits/day<br/>
+<b>STREAK LEADER</b> &rarr; <a href="https://github.com/drousias">@drousias</a> · 2-day active streak</p>
 
 <sub>Metrics are computed from public contribution telemetry over the last 365 days. Private
 contributions may be undercounted. Streaks count consecutive days with at least one commit.
@@ -182,7 +182,7 @@ Operators with no commits in the window are hidden.</sub>
 <!-- ACTIVITY:START -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/combined-activity.svg?v=7c8f75199bbc" width="100%" alt="Combined contribution activity across CPSEC-UCY operators" />
+<img src="https://raw.githubusercontent.com/CPSsec-UCY/.github/main/profile/assets/combined-activity.svg?v=f114b9a3db0a" width="100%" alt="Combined contribution activity across CPSEC-UCY operators" />
 
 <sub>Combined public contribution activity · 7 operators · trailing 365 days</sub>
 </div>
